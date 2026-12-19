@@ -311,3 +311,20 @@ I used the Code0 VS Code extension during the development of EventEase to review
 ### Independent Verification
 
 Code0 was used primarily as a code-review assistant. I manually tested the main application workflows, reviewed suggested improvements, and ensured I understood the implementation before making changes.
+
+## Application Screenshots
+
+### Event Details
+![Event Details](Screenshots/event%20details.png)
+
+### Booking Page
+![Booking Page](Screenshots/booking.png)
+
+### Booking Confirmation
+![Booking Confirmation](Screenshots/booking%20confirmation.png)
+
+### Admin Dashboard
+![Admin Dashboard](Screenshots/admin%20dashboard.png)
+
+### Admin Bookings
+![Admin Bookings](Screenshots/admin%20bookings.png)
