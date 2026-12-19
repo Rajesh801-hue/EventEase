@@ -1,0 +1,288 @@
+\# EventEase – Event Booking Platform
+
+
+
+EventEase is a full-stack web application that simplifies event discovery and ticket booking. Users can explore events, book tickets, receive QR-based confirmations, and manage their reservations. Administrators can manage events and monitor bookings through a dedicated dashboard.
+
+
+
+\## Features
+
+
+
+\### User Features
+
+\- User registration and login.
+
+\- Browse, search, and filter events.
+
+\- View event details, pricing, location, and availability.
+
+\- Book tickets with quantity selection.
+
+\- Receive unique booking codes and QR codes.
+
+\- View and cancel eligible bookings.
+
+\- Automatic ticket availability updates.
+
+
+
+\### Admin Features
+
+\- Dedicated admin dashboard.
+
+\- Create, update, and delete events.
+
+\- View all bookings.
+
+\- Monitor users, events, bookings, and confirmed revenue.
+
+
+
+\### Additional Features
+
+\- Responsive user interface.
+
+\- JWT-based authentication.
+
+\- Role-based access control.
+
+\- Prevention of ticket overselling.
+
+\- Simulated checkout (no real payment gateway).
+
+
+
+\## Technology Stack
+
+
+
+| Area | Technologies |
+
+|---|---|
+
+| Frontend | React.js, Vite, CSS |
+
+| Backend | Node.js, Express.js |
+
+| Database | MongoDB Atlas, Mongoose |
+
+| Authentication | JWT, bcryptjs |
+
+| API Communication | Axios |
+
+| QR Codes | qrcode |
+
+| Notifications | React Hot Toast |
+
+| Charts | Recharts |
+
+| Version Control | Git, GitHub |
+
+
+
+\## Project Structure
+
+
+
+```text
+
+EventEase/
+
+├── backend/
+
+│   ├── config/
+
+│   ├── controllers/
+
+│   ├── middleware/
+
+│   ├── models/
+
+│   ├── routes/
+
+│   ├── seedEvents.js
+
+│   └── server.js
+
+├── frontend/
+
+│   ├── public/
+
+│   └── src/
+
+│       ├── components/
+
+│       ├── context/
+
+│       ├── pages/
+
+│       └── services/
+
+├── .gitignore
+
+└── README.md
+
+```
+
+
+
+\## Installation and Setup
+
+
+
+\### Prerequisites
+
+\- Node.js and npm
+
+\- MongoDB Atlas account or local MongoDB
+
+\- Git
+
+
+
+\### 1. Clone the Repository
+
+
+
+```bash
+
+git clone https://github.com/Rajesh801-hue/EventEase.git
+
+cd EventEase
+
+```
+
+
+
+\### 2. Backend Setup
+
+
+
+```bash
+
+cd backend
+
+npm install
+
+```
+
+
+
+Create a `.env` file inside the backend folder:
+
+
+
+```env
+
+PORT=5000
+
+MONGO\_URI=your\_mongodb\_connection\_string
+
+JWT\_SECRET=your\_secure\_random\_secret
+
+```
+
+
+
+Start the backend:
+
+
+
+```bash
+
+node server.js
+
+```
+
+
+
+Backend URL: http://localhost:5000
+
+
+
+\### 3. Frontend Setup
+
+
+
+Open another terminal:
+
+
+
+```bash
+
+cd frontend
+
+npm install
+
+npm run dev
+
+```
+
+
+
+Frontend URL: http://localhost:5173
+
+
+
+\## Admin Access
+
+
+
+New registrations receive the default `user` role. To configure an administrator, update the corresponding user's role to `admin` in MongoDB.
+
+
+
+\## Booking Workflow
+
+
+
+1\. Register or log in.
+
+2\. Browse available events.
+
+3\. Select an event and ticket quantity.
+
+4\. Complete the simulated checkout.
+
+5\. Receive a booking confirmation and QR code.
+
+6\. Manage bookings through My Bookings.
+
+
+
+\## Future Enhancements
+
+
+
+\- Real payment gateway integration.
+
+\- Email notifications.
+
+\- Event reviews and ratings.
+
+\- Advanced analytics.
+
+\- Cloud deployment.
+
+
+
+\## Author
+
+
+
+\*\*Rajesh Nakkana\*\*
+
+
+
+GitHub: \[Rajesh801-hue](https://github.com/Rajesh801-hue)
+
+
+
+\## Repository
+
+
+
+\[EventEase – GitHub](https://github.com/Rajesh801-hue/EventEase)
+
