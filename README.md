@@ -286,3 +286,28 @@ GitHub: \[Rajesh801-hue](https://github.com/Rajesh801-hue)
 
 \[EventEase – GitHub](https://github.com/Rajesh801-hue/EventEase)
 
+
+## AI Development Experience – Code0
+
+I used the Code0 VS Code extension during the development of EventEase to review my implementation, identify potential issues, and improve my understanding of full-stack development.
+
+### Development Activities
+
+**1. Code Review and Application Functionality**
+- Used Code0 to review the event booking workflow and identify potential implementation issues.
+- Independently verified registration, login, event browsing, booking, cancellation, and QR-code generation.
+- Outcome: Confirmed the main application workflows and identified areas for improvement.
+
+**2. Backend Security Review**
+- Used Code0 to identify potential concerns involving JWT authentication, CORS configuration, input validation, and booking consistency.
+- Independently inspected Express routes, authentication middleware, and backend controllers.
+- Outcome: Improved my understanding of backend security and restricted CORS to the frontend origin.
+
+**3. Code Quality and Documentation**
+- Used Code0 to review code maintainability, error handling, testing, and documentation.
+- Independently checked the project structure, README instructions, and application startup process.
+- Outcome: Improved project documentation and identified areas for future development.
+
+### Independent Verification
+
+Code0 was used primarily as a code-review assistant. I manually tested the main application workflows, reviewed suggested improvements, and ensured I understood the implementation before making changes.
